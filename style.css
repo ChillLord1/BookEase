@@ -1,0 +1,245 @@
+
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0B1120;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+}
+
+/* Welcome heading */
+h1 {
+    text-align: center;
+    margin-top: 100px;
+    font-size: 45px;
+    color: #D4AF37;
+}
+
+
+/* Navigation bar */
+.navbar {
+    border-bottom: 1px solid #1E293B;
+}
+
+.navbar-brand {
+    color: #FFFFFF !important;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar-brand span {
+    color: #D4AF37;
+}
+
+.nav-links a {
+    color: #CBD5E1;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #D4AF37;
+}
+
+/* Get Started button */
+.nav-links .get-started {
+    background-color: #D4AF37;
+    color: #0B1120;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.nav-links .get-started:hover {
+    background-color: #F0CA55;
+    color: #0B1120;
+}
+
+
+/* Hero Section */
+.hero-section {
+    min-height: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+/* Small gold label */
+.hero-tag {
+    display: inline-block;
+    color: #D4AF37;
+    border: 1px solid #D4AF37;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+/* Hero heading */
+.hero-section h1 {
+    font-size: 55px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: #FFFFFF;
+    margin: 0 0 25px;
+}
+
+.hero-section h1 span {
+    display: block;
+    color: #D4AF37;
+}
+
+/* Description */
+.hero-section p {
+    color: #94A3B8;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto 35px;
+}
+
+/* Hero buttons */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+}
+
+.hero-buttons a {
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn {
+    background-color: #D4AF37;
+    color: #0B1120;
+}
+
+.hero-btn:hover {
+    background-color: #F0CA55;
+    transform: translateY(-3px);
+}
+
+.learn-btn {
+    border: 1px solid #D4AF37;
+    color: #D4AF37;
+}
+
+.learn-btn:hover {
+    background-color: #D4AF37;
+    color: #0B1120;
+}
+
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 36px;
+    }
+
+    .hero-section p {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+
+/* Features Section */
+.features-section {
+    padding: 90px 8%;
+    background-color: #0F172A;
+}
+
+/* Features Heading */
+.features-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+.features-heading span {
+    color: #D4AF37;
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.features-heading h2 {
+    color: #FFFFFF;
+    font-size: 38px;
+    font-weight: bold;
+    margin: 18px 0;
+}
+
+.features-heading p {
+    color: #94A3B8;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Features Container */
+.features-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Feature Cards */
+.feature-card {
+    background-color: #172033;
+    border: 1px solid #263248;
+    padding: 35px 25px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    border-color: #D4AF37;
+    transform: translateY(-6px);
+}
+
+.feature-card h3 {
+    color: #D4AF37;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.feature-card p {
+    color: #94A3B8;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .features-container {
+        grid-template-columns: 1fr;
+    }
+
+    .features-heading h2 {
+        font-size: 29px;
+    }
+
+    .features-section {
+        padding: 65px 6%;
+    }
+}
