@@ -320,3 +320,243 @@ h1 {
         padding: 70px 6%;
     }
 }
+
+
+/* Pricing Section */
+.pricing-section {
+    padding: 100px 8%;
+    background-color: #0F172A;
+    text-align: center;
+}
+
+/* Pricing Heading */
+.pricing-heading {
+    max-width: 650px;
+    margin: 0 auto 50px;
+}
+
+.pricing-heading span {
+    color: #D4AF37;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.pricing-heading h2 {
+    color: #FFFFFF;
+    font-size: 38px;
+    margin: 18px 0;
+    font-weight: bold;
+}
+
+.pricing-heading p {
+    color: #94A3B8;
+    line-height: 1.8;
+}
+
+/* Pricing Card */
+.pricing-card {
+    max-width: 430px;
+    margin: auto;
+    padding: 40px 35px;
+    background-color: #172033;
+    border: 1px solid #D4AF37;
+    border-radius: 14px;
+}
+
+/* Trial Label */
+.trial-label {
+    color: #D4AF37;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.pricing-card h3 {
+    color: #FFFFFF;
+    font-size: 28px;
+    margin: 20px 0 12px;
+}
+
+.trial-description {
+    color: #94A3B8;
+    line-height: 1.7;
+}
+
+/* Features List */
+.pricing-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 30px 0;
+    text-align: left;
+}
+
+.pricing-card ul li {
+    color: #CBD5E1;
+    padding: 12px 0;
+    border-bottom: 1px solid #263248;
+}
+
+.pricing-card ul li::before {
+    content: "✓";
+    color: #D4AF37;
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+/* Pricing Button */
+.pricing-btn {
+    display: block;
+    background-color: #D4AF37;
+    color: #0B1120;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.pricing-btn:hover {
+    background-color: #F0CA55;
+    transform: translateY(-3px);
+}
+
+.pricing-note {
+    color: #94A3B8;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .pricing-heading h2 {
+        font-size: 30px;
+    }
+
+    .pricing-card {
+        padding: 30px 22px;
+    }
+}
+
+/* Footer */
+.footer {
+    background-color: #080D19;
+    padding: 65px 8% 20px;
+    border-top: 1px solid #263248;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.footer-brand h2 {
+    color: #fff;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer-brand h2 span {
+    color: #D4AF37;
+}
+
+.footer-brand p,
+.footer-links a {
+    color: #94A3B8;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer-brand p {
+    max-width: 300px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links h3 {
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #D4AF37;
+}
+
+.footer-bottom {
+    border-top: 1px solid #263248;
+    text-align: center;
+    margin-top: 45px;
+    padding-top: 20px;
+}
+
+.footer-bottom p {
+    color: #64748B;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .footer {
+        padding: 50px 6% 20px;
+    }
+}
+
+/* Mobile Navigation */
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: #D4AF37;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        position: relative;
+        padding: 20px !important;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none !important;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #0B1120;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px !important;
+        padding: 25px 0;
+        z-index: 1000;
+    }
+
+    .nav-links.active {
+        display: flex !important;
+    }
+}
